@@ -14,4 +14,6 @@ _**IMPORTANT:**_ The Nunchuk app settings default the Positive & Negative Rampin
 ### FIRST BENCH TEST
 
 1. Ensure your OSRR is fully charged.
-2. 
+2. If your VESC/Unity is connected to the VESC/FOCBOX Tool, You can enable "RT App Data" and view the throttle input in realtime on the Nunchuk App Config page. 
+3. Slowly ramp your throttle up to full, return to center. Test braking, etc. 
+4. If remote & board are responding appropriately, go have fun on the road! Be careful! As with any hardware change, you should test slowly and deliberately and put safety above all else. 
