@@ -36,15 +36,22 @@
 
 ### 1. Open the [OSRR-rev1.ino](https://github.com/DresnerRobotics/OSRR/blob/master/OSRR-Firmware/OSRR-rev1/OSRR-rev1.ino) from the Arduino IDE. 
 
-[[/images/osrr-IDE-ss.PNG]]
+[[images/osrr-IDE-ss.PNG]]
 
-### 2. You will be programming the LCD module inside the OSRR directly, which requires that you open up the enclosure & remove the LCD module from its socket. 
+### 2. Modify configuration board settings on the [config.h](https://github.com/DresnerRobotics/OSRR/blob/master/OSRR-Firmware/OSRR-rev1/config.h) tab as necessary.
 
-### 3. 
+[[images/config.PNG]]
 
-### 4. Select the correct Board & Serial Comm Port.
+### 3. Remove LCD Module from Remote, plug into 4D-UPA USB Programmer. 
+
+* You will be programming the LCD module inside the OSRR directly using the supplied 4D-UPA USB Programmer. This requires that you open up the enclosure & remove the LCD module from its socket. Please note: The LCD module should be considered fragile, and please pay close attention to Pin orientation- it should only be plugged in one-way. 
+
+### 4. Plug in via USB & Select the correct Board & Serial Comm Port.
 
 [[images/osrr-board-select-ss.PNG]]
 [[images/osrr-commport-select-ss.PNG]]
 
-### WIP 
+### 5. Select Upload, confirm success. 
+
+### 6. Carefully re-install your LCD module inside your Remote. Note Orientation.
+
