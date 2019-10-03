@@ -44,14 +44,28 @@
 
 ### 3. Remove LCD Module from Remote, plug into 4D-UPA USB Programmer. 
 
-* You will be programming the LCD module inside the OSRR directly using the supplied 4D-UPA USB Programmer. This requires that you open up the enclosure & remove the LCD module from its socket. Please note: The LCD module should be considered fragile, and please pay close attention to Pin orientation- it should only be plugged in one-way. 
+* You will be programming the LCD module inside the OSRR directly using the supplied 4D-UPA USB Programmer. This requires that you first open up the enclosure & remove the LCD module from its socket. 
+[[images/remove.PNG]]
 
-### 4. Plug in via USB & Select the correct Board & Serial Comm Port.
+* The LCD module should be considered fragile, and please pay close attention to Pin orientation- it should only be plugged in one-way. 
+[[images/orientation.PNG]]
+* **NOTE MODULE PIN ORIENTATION.**
+[[images/plug.PNG]]
+
+### 4. Plug in 4D-UPA Programmer via USB Cable.
+
+[[images/plugUSB.PNG]]
+
+### 5. Select the correct Board & Serial Comm Port.
 
 [[images/osrr-board-select-ss.PNG]]
 [[images/osrr-commport-select-ss.PNG]]
 
-### 5. Select Upload, confirm success. 
+### 6. Select Upload, confirm success. 
+[[images/upload.PNG]]
 
-### 6. Carefully re-install your LCD module inside your Remote. Note Orientation.
+### 7. Carefully re-install your LCD module inside your Remote. Note Orientation.
+[[images/reinstall2.PNG]]
+[[images/reinstall1.PNG]]
+
 
