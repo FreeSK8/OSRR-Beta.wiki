@@ -48,9 +48,9 @@
 [[images/remove.PNG]]
 
 * The LCD module should be considered fragile, and please pay close attention to Pin orientation- it should only be plugged in one-way. 
-[[images/orientation.PNG]]
+[[images/orientation.png]]
 * **NOTE MODULE PIN ORIENTATION.**
-[[images/plug.PNG]]
+[[images/plug.png]]
 
 ### 4. Plug in 4D-UPA Programmer via USB Cable.
 
@@ -62,10 +62,10 @@
 [[images/osrr-commport-select-ss.PNG]]
 
 ### 6. Select Upload, confirm success. 
-[[images/upload.PNG]]
+[[images/upload.png]]
 
 ### 7. Carefully re-install your LCD module inside your Remote. Note Orientation.
-[[images/reinstall2.PNG]]
-[[images/reinstall1.PNG]]
+[[images/reinstall2.png]]
+[[images/reinstall1.png]]
 
 
