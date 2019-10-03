@@ -1,3 +1,5 @@
+**Please turn off your remote when making any changes to your VESC configuration. This includes mobile app via bluetooth, vesc-tool, etc**
+
 ### CONFIGURATION OF VESC CONTROL APP SETTINGS.
 
 1. Plug the OSRR Receiver module cable into the 7/8 pin UART port on your master VESC/Unity. 
