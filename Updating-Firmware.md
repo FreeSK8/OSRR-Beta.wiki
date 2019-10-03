@@ -1,3 +1,6 @@
+### Do I need to update Firmware?
+* If you are in beta, probably not. This is primarily for those that would like to update their settings or experiment with the dev firmware. It is recommended to wait until final beta 0.5 firmware is released, as it allows for configuration on remote. 
+
 ### 1. Install the Arduino IDE (tested on 1.8.9 Windows/Linux). 
 * Launch it to ensure appropriate User folders are created.
 ### 2. Install library dependencies.
