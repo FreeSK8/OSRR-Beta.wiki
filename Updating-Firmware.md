@@ -1,5 +1,7 @@
 ### Do I need to update Firmware?
-* If you are in beta, probably not. This is primarily for those that would like to update their settings or experiment with the dev firmware. It is recommended to wait until final beta 0.5 firmware is released, as it allows for configuration on remote. 
+* If you are in beta, probably not, at least not yet. It's a somewhat clunky process if you've not worked with Arduino before. This is primarily for those that would like to update their settings or experiment with the dev firmware. It is recommended to wait until final beta 0.5 firmware is released, as it allows for configuration on remote. 
+
+## One-Time Setup of Arduino IDE 
 
 ### 1. Install the Arduino IDE (tested on 1.8.9 Windows/Linux). 
 * Launch it to ensure appropriate User folders are created.
@@ -27,6 +29,18 @@
 * Select Install/Update.
 
 [[images/osrr-board-manager-ss.PNG]]
+
+* **You should now exit the Arduino IDE and relaunch it to ensure the updates you made are enabled.**
+
+## Flashing/Updating Firmware
+
+### 1. Open the [OSRR-rev1.ino](https://github.com/DresnerRobotics/OSRR/blob/master/OSRR-Firmware/OSRR-rev1/OSRR-rev1.ino) from the Arduino IDE. 
+
+[[/images/osrr-IDE-ss.PNG]]
+
+### 2. You will be programming the LCD module inside the OSRR directly, which requires that you open up the enclosure & remove the LCD module from its socket. 
+
+### 3. 
 
 ### 4. Select the correct Board & Serial Comm Port.
 
