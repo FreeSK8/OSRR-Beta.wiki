@@ -15,6 +15,8 @@
 
 _**IMPORTANT:**_ The Nunchuk app settings default the Positive & Negative Ramping Time value to 0.9/0.3s which is 3x the normal default. Please ensure you update these to a more reasonable value (ie: 0.3/0.1).
 
+9. Write App Configuration to save settings. 
+
 ### FIRST BENCH TEST
 
 1. Ensure your OSRR is fully charged. Power on your remote first, then your board. 
