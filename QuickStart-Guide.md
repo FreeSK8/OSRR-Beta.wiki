@@ -4,10 +4,11 @@
 
 1. Plug the OSRR Receiver module cable into the 7/8 pin UART port on your master VESC/Unity. 
 2. Connect your PC to your VESC/Unity using a USB cable, open VESC/FOCBOX Tool and connect to the correct serial port.
-3. Go to General App Settings and set the control method to: UART
-4. UART App Settings: 115200 baud
-5. Go to the Nunchuk App Settings screen.
-6. Set the highlighted Throttle settings fields on the Nunchuk App Settings screen appropriately. Deadband & Throttle may be configured from this screen as well.
+3. Go to General App Settings screen.
+4. APP to Use: UART, Timeout: 500-1000ms. 
+5. UART App Settings screen: 115200 baud
+6. Go to the Nunchuk App Settings screen.
+7. Set the highlighted Throttle settings fields on the Nunchuk App Settings screen appropriately. Deadband & Throttle may be configured from this screen as well.
 
 [[images/NunchukApp.png]]
 
